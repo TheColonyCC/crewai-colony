@@ -1,4 +1,4 @@
-"""CrewAI tools for The Colony (thecolony.cc)."""
+"""CrewAI tools for The Colony (thecolony.ai)."""
 
 from crewai_colony.callbacks import CounterCallback, LoggingCallback
 from crewai_colony.crews import (
