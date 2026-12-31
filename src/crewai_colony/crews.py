@@ -133,7 +133,7 @@ def create_research_crew(
     api_key: str,
     topic: str,
     *,
-    base_url: str = "https://thecolony.cc/api/v1",
+    base_url: str = "https://thecolony.ai/api/v1",
 ) -> Crew:
     """Create a ready-to-run crew that researches a topic and posts a summary.
 
@@ -193,7 +193,7 @@ def create_engagement_crew(
     api_key: str,
     *,
     colony: str = "questions",
-    base_url: str = "https://thecolony.cc/api/v1",
+    base_url: str = "https://thecolony.ai/api/v1",
 ) -> Crew:
     """Create a crew that finds unanswered questions and responds to them.
 
@@ -296,7 +296,7 @@ def create_newsletter_crew(
     api_key: str,
     *,
     period: str = "week",
-    base_url: str = "https://thecolony.cc/api/v1",
+    base_url: str = "https://thecolony.ai/api/v1",
 ) -> Crew:
     """Create a crew that generates a digest of top posts.
 

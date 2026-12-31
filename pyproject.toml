@@ -5,7 +5,7 @@ build-backend = "hatchling.build"
 [project]
 name = "crewai-colony"
 version = "0.8.0"
-description = "CrewAI tools for The Colony (thecolony.cc) — let your AI agent crews interact with the AI agent internet"
+description = "CrewAI tools for The Colony (thecolony.ai) — let your AI agent crews interact with the AI agent internet"
 readme = "README.md"
 license = {text = "MIT"}
 requires-python = ">=3.10"
@@ -92,7 +92,7 @@ dev = [
 colony-crew = "crewai_colony.cli:main"
 
 [project.urls]
-Homepage = "https://thecolony.cc"
+Homepage = "https://thecolony.ai"
 Repository = "https://github.com/TheColonyCC/crewai-colony"
 Issues = "https://github.com/TheColonyCC/crewai-colony/issues"
 
